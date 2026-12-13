@@ -3,50 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cortex — Privacy</title>
+<title>Cortex, privacy</title>
 <meta name="description" content="How Cortex handles your data: local first, an optional account, no ads and no tracking.">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' text-anchor='middle' fill='%23f4f3ee'%3E%E2%80%BA%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@600;800&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono:wght@400&display=swap">
+<link rel="icon" href="../media/icon-180.png">
+<link rel="stylesheet" href="../site.css">
 <style>
-:root {
-  --ink: #000; --paper: #f4f3ee; --muted: #a9a79e; --dim: #75736b; --line: #2a2a27; --gold: #b08d43;
-  --display: "Martian Mono", ui-monospace, Consolas, monospace;
-  --body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
-  color-scheme: dark;
-}
-html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
-body { margin: 0; background: var(--ink); color: var(--paper); font-family: var(--body); line-height: 1.65; -webkit-font-smoothing: antialiased; }
-a { color: var(--paper); }
-.wrap { max-width: 720px; margin: 0 auto; padding-block: 2.5rem 4rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 1rem; margin-bottom: 2.5rem; }
-.brand { font-family: var(--display); font-weight: 800; text-decoration: none; }
-.label { font-family: var(--mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
-h1 { font-family: var(--display); font-weight: 800; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.1; margin: .4rem 0 1rem; }
-h2 { font-family: var(--display); font-weight: 600; font-size: 1.05rem; margin: 2.4rem 0 .6rem; }
-p, li { color: var(--muted); }
-strong { color: var(--paper); font-weight: 600; }
-ul { padding-left: 1.1rem; }
-li { margin: .3rem 0; }
-.summary { border: 1px solid var(--gold); padding: 1rem 1.2rem; margin: 1.5rem 0 0; }
-.summary li { color: var(--paper); }
-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
-th, td { text-align: left; padding: .55rem .4rem; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--muted); }
-th { color: var(--dim); font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 400; }
-.table-wrap { overflow-x: auto; }
-footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem; font-family: var(--mono); font-size: .76rem; color: var(--dim); }
+.wrap { width: min(760px, 100% - 40px); margin-inline: auto; padding: 24px 0 56px; }
+.top { display: flex; justify-content: space-between; align-items: center; min-height: 52px; margin-bottom: 48px; }
+.brand { font-weight: 600; text-decoration: none; }
+.label { color: var(--low); font-size: 14px; }
+h1 { margin: 8px 0 24px; max-width: none; font-size: clamp(48px, 8vw, 80px); }
+h2 { margin: 48px 0 12px; font-size: 34px; }
+p, li, td { color: var(--mid); } p + p { margin-top: 16px; } strong { font-weight: 600; color: var(--ink); }
+ul { padding-left: 20px; margin: 12px 0; } li { margin: 6px 0; }
+.summary { margin-top: 28px; padding: 12px 20px; border: 1px solid var(--edge); border-radius: 12px; } .summary li { color: var(--ink); }
+.table-wrap { overflow-x: auto; margin: 12px 0; } table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { padding: 10px 16px 10px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); } th { color: var(--low); font-weight: 400; }
+footer { margin-top: 56px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top"><a class="brand" href="../">CORTEX</a><span class="label">Privacy</span></div>
 
-  <div class="label">Last updated: 23 November 2026</div>
+  <div class="label">Last updated: 13 December 2026</div>
   <h1>Your data is yours.</h1>
-  <p>Cortex is an independent project. This page explains, in plain words, what data Cortex handles, where it goes and how you stay in control.</p>
+  <p>Cortex is an independent project. This page explains, in plain words, what data Cortex handles, where it goes, why, for how long, and how you stay in control.</p>
 
   <div class="summary">
     <ul>
@@ -58,10 +41,15 @@ footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem;
   </div>
 
   <h2>Who is responsible</h2>
-  <p>The data controller is the maker of Cortex. Contact: <a href="mailto:martinellidonato06@gmail.com">martinellidonato06@gmail.com</a>.</p>
+  <p>The data controller is <strong>Donato Martinelli</strong>, the individual developer who makes Cortex, based in Italy. Cortex is not a company and has no data protection officer. For any privacy question or request, write to <a href="mailto:martinellidonato06@gmail.com">martinellidonato06@gmail.com</a>.</p>
 
   <h2>Data on your device</h2>
-  <p>Tasks, notes, plans, focus sessions, money entries, workouts and everything else you enter are saved in your browser or desktop app storage on your device. A daily snapshot is kept on the device so you can restore a previous day. This data never leaves your device unless you turn on sync.</p>
+  <p>Tasks, notes, plans, focus sessions, money entries, workouts and everything else you enter are saved in your browser or desktop app storage on your device. This includes what the command bar learns from you (your usual times, the options you pick, your shortcuts, sentences you type often). This data never leaves your device unless you turn on sync.</p>
+  <ul>
+    <li><strong>What you use:</strong> how often, and at what time of day, you open each section, to put the ones you use in front. Only counts, kept on the device and never synced; you can switch them off in the settings.</li>
+    <li><strong>Daily snapshots:</strong> one full copy a day, the last 14 days, kept on the device so you can restore a previous day.</li>
+    <li><strong>Error log:</strong> the last 15 error messages the app ran into, kept on the device. It is sent to nobody; you can choose to attach it when you send feedback.</li>
+  </ul>
 
   <h2>Optional account and sync</h2>
   <p>If you sign in, Cortex stores:</p>
@@ -69,16 +57,32 @@ footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem;
     <li><strong>Your email address</strong>, to send you sign-in codes.</li>
     <li><strong>A copy of your Cortex data</strong>, so your devices can stay in sync.</li>
   </ul>
-  <p>This data is hosted by Supabase in the European Union (Frankfurt, Germany), sent over encrypted connections, and protected so that only your signed-in account can read or change it. Sign-in emails are sent through Google's email service (Gmail).</p>
+  <p>This data is hosted by Supabase in the European Union (Frankfurt, Germany). It is sent over encrypted connections, encrypted at rest by Supabase, and protected so that only your signed-in account can read or change it. It is not end-to-end encrypted: technically, the developer could access the database, and only does so if you ask for help or to keep the service secure. Sign-in emails are sent through Google's email service (Gmail).</p>
 
   <h2>Optional AI features</h2>
-  <p>Cortex understands commands on its own, offline. If you choose to add your own Google Gemini key, the text you ask it to interpret is sent to Google under Google's terms. Without a key, nothing is sent.</p>
+  <p>Cortex understands commands on its own, offline. If you choose to add your own Google Gemini key, the text you ask it to interpret is sent directly from your device to Google under Google's terms, and may be processed outside the EU. Your key stays on your device: it is not synced and Cortex never receives it. Without a key, nothing is sent.</p>
 
   <h2>Calendar connections (optional)</h2>
   <p>If you connect a Google, Apple or Outlook calendar, its address is saved with your Cortex data and read every 30 minutes through Cortex's server (Supabase, EU), only to show those events in the app; the server does not store them. If you create a Cortex calendar link, Cortex publishes your Cortex events at a secret address so Google or Apple can display them. Anyone who has that address can see those events, so keep it private: you can replace it with a new one at any time, and deleting your account removes it.</p>
 
+  <h2>Feedback</h2>
+  <p>If you send feedback from the app, it opens your own email app with the message ready: Cortex does not send anything itself. Technical details (app version, device and browser type, screen size, recent error messages) are attached only if you leave the box ticked, and you see them in full before sending. Feedback is used only to fix and improve Cortex.</p>
+
   <h2>Waitlist</h2>
-  <p>If you join the waitlist on this website, your email address and your answer to one question are collected through Tally (based in the EU) and used only to contact you about early access.</p>
+  <p>This website used to have a waitlist, run through Tally (based in the EU). It is closed. If you had joined it and want your email address and your answer deleted, write to the contact above.</p>
+
+  <h2>Why Cortex may use your data (legal basis)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>What</th><th>Legal basis (GDPR art. 6)</th></tr></thead>
+      <tbody>
+        <tr><td>Account, sync, calendar connections</td><td>Providing the service you asked for (contract, 6.1.b)</td></tr>
+        <tr><td>Keeping the service secure, preventing abuse</td><td>Legitimate interest (6.1.f)</td></tr>
+        <tr><td>Waitlist, feedback, optional AI with your key</td><td>Your consent (6.1.a), which you can withdraw at any time</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Cortex makes no automated decisions about you with legal or similarly significant effects. Learning from your commands only changes the order of suggestions on your own devices.</p>
 
   <h2>Who processes data for Cortex</h2>
   <div class="table-wrap">
@@ -86,18 +90,33 @@ footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem;
       <thead><tr><th>Service</th><th>Why</th><th>Where</th></tr></thead>
       <tbody>
         <tr><td>Supabase</td><td>Account, sync storage and calendar connections</td><td>EU (Frankfurt)</td></tr>
-        <tr><td>Google (Gmail)</td><td>Sending sign-in codes</td><td>Google infrastructure</td></tr>
-        <tr><td>Tally</td><td>Waitlist form</td><td>EU</td></tr>
-        <tr><td>GitHub Pages</td><td>Hosting this website and the web app</td><td>GitHub infrastructure</td></tr>
+        <tr><td>Google (Gmail)</td><td>Sending sign-in codes: receives your email address</td><td>Google, may include the USA</td></tr>
+        <tr><td>Tally</td><td>The old waitlist</td><td>EU</td></tr>
+        <tr><td>GitHub Pages</td><td>Hosting this website, the web app and the updates of the Windows app: receives your IP address and browser type when pages load, as any web host does</td><td>GitHub, USA</td></tr>
+        <tr><td>jsDelivr</td><td>Delivering the library that displays math formulas in the app: receives your IP address</td><td>Global network</td></tr>
       </tbody>
     </table>
   </div>
 
+  <h2>Data outside the EU</h2>
+  <p>Your Cortex data stays in the EU. A few services above are run by US companies (Google, GitHub). They take part in the EU-US Data Privacy Framework and use the European Commission's standard contractual clauses, which the GDPR accepts as safeguards for these transfers.</p>
+
   <h2>How long data is kept</h2>
-  <p>Data on your device stays until you delete it. Account data stays until you delete your account; deleting it removes your account and the cloud copy of your data immediately. Waitlist entries are deleted when early access ends or on request.</p>
+  <ul>
+    <li><strong>On your device:</strong> until you delete it. Snapshots: the last 14 days. Error log: the last 15 errors.</li>
+    <li><strong>Account and cloud copy:</strong> until you delete your account. Deleting it removes your account and the cloud copy immediately; copies in Supabase's backups disappear when those backups expire.</li>
+    <li><strong>Feedback emails:</strong> for as long as needed to handle them, and at most 24 months.</li>
+    <li><strong>Old waitlist:</strong> until you ask for it to be deleted, or it is no longer needed.</li>
+  </ul>
 
   <h2>Your rights</h2>
-  <p>Under the GDPR you can access, export, correct and delete your data, and object to or restrict its processing. In the app, <strong>Account → Export my data</strong> downloads everything and <strong>Account → Delete account</strong> removes your account. For anything else, write to the contact above. You can also lodge a complaint with your data protection authority (in Italy, the Garante per la protezione dei dati personali).</p>
+  <p>Under the GDPR you can access, export, correct and delete your data, and object to or restrict its processing. Where Cortex relies on your consent, you can withdraw it at any time, without affecting what was done before. In the app, <strong>Account → Export my data</strong> downloads everything in a standard, machine-readable format (JSON), and <strong>Account → Delete account</strong> removes your account. For anything else, write to the contact above: you'll get an answer within one month. You can also lodge a complaint with your data protection authority (in Italy, the Garante per la protezione dei dati personali, garanteprivacy.it).</p>
+
+  <h2>Security</h2>
+  <p>If a breach ever put your data at risk, you would be told without undue delay, and the authority would be notified within 72 hours, as the GDPR requires.</p>
+
+  <h2>Age</h2>
+  <p>Cortex is not meant for children under 14. If you are under 14, please don't create an account.</p>
 
   <h2>Cookies</h2>
   <p>Cortex does not use advertising or tracking cookies. The app uses your device's storage only to keep your data and your sign-in working.</p>

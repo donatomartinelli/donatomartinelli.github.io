@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cortex: write one line, it lands where it belongs</title>
+<meta name="description" content="Your day, study, notes, money and gym in one place. Write the way you talk and Cortex puts each thing where it should be. In the browser, on the phone and on Windows, offline too.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://donatomartinelli.github.io/cortex/en/">
+<link rel="alternate" hreflang="it" href="https://donatomartinelli.github.io/cortex/">
+<link rel="alternate" hreflang="en" href="https://donatomartinelli.github.io/cortex/en/">
+<link rel="alternate" hreflang="x-default" href="https://donatomartinelli.github.io/cortex/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Cortex: write one line, it lands where it belongs">
+<meta property="og:description" content="Your day, study, notes, money and gym in one place. Write the way you talk and Cortex puts each thing where it should be. In the browser, on the phone and on Windows, offline too.">
+<meta property="og:url" content="https://donatomartinelli.github.io/cortex/en/">
+<meta property="og:image" content="https://donatomartinelli.github.io/cortex/media/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../media/icon-180.png">
+<link rel="apple-touch-icon" href="../media/icon-180.png">
+<link rel="preload" href="/fonts/vt323-latin-bf1924.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css?v=a8a1f857">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="hero">
+  <canvas class="field" aria-hidden="true"></canvas>
+  <nav class="w" aria-label="Page">
+    <a class="name" href="../en/">Cortex</a>
+    <a class="far" href="#now">How it works</a>
+    <a class="far" href="#install">Install</a>
+    <a href=".././" hreflang="it" lang="it">Italiano</a>
+  </nav>
+  <div class="w hero-body">
+    <h1>Write one line, it lands where it belongs</h1>
+    <div class="try">
+      <form class="bar" id="bar">
+        <label for="line"><span aria-hidden="true">›</span><input id="line" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Try a line of your own" aria-describedby="answer"></label>
+        <output id="answer" for="line"><span></span><span></span></output>
+        <ol id="landed" aria-label="The lines you tried" hidden></ol>
+      </form>
+      <p class="examples" id="examples" aria-label="Examples"></p>
+    </div>
+    <p class="go">
+      <a class="btn is-first" href="https://donatomartinelli.github.io/HabitTracker/">Open Cortex</a>
+      <a class="btn" href="https://github.com/donatomartinelli/HabitTracker/releases/latest/download/cortex-setup.exe" data-win>Download for Windows</a>
+    </p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="w now" id="now">
+    <div class="lead"><h2>Open it and you know what to do</h2><p>Cortex looks at your day, finds the free time and suggests the subject with the closest exam, for the minutes you have. One button starts the timer.</p></div>
+    <img src="../media/today.webp" width="2160" height="1350" alt="The Today page: it is 14:20, there are 70 minutes free before the lab group and Cortex suggests Linear Algebra, with the exam in 28 days">
+  </section>
+
+  <section class="w phones">
+    <div class="lead"><h2>What you use stays in front</h2><p>Cortex counts what you open and when. The sections of every day stay under your thumb, the ones you have not touched for weeks step aside, and come back as soon as you open them.</p><p>The counts stay on your device, and you can switch them off.</p></div>
+    <img src="../media/phone-today.webp" width="780" height="1688" alt="Today on the phone, with the glass dock at the bottom" loading="lazy">
+    <img src="../media/phone-gym.webp" width="780" height="1688" alt="Today’s workout on the phone, with the weights of last time" loading="lazy">
+  </section>
+
+  <section class="looks" aria-labelledby="looks-h">
+    <div class="w">
+      <div class="lead"><h2 id="looks-h">Make it yours</h2><p>Liquid glass, frosted or solid, more or less clear. Six themes, the corners, the menu on the side or at the bottom, a background that moves by an equation you choose. Each device has its own look.</p></div>
+      <div class="picks" role="group" aria-label="Looks">
+        <button type="button" aria-pressed="true" data-look="look-1">Glass and dock</button>
+        <button type="button" aria-pressed="false" data-look="look-2">Amber</button>
+        <button type="button" aria-pressed="false" data-look="look-3">Full colours</button>
+        <button type="button" aria-pressed="false" data-look="look-4">Bare</button>
+      </div>
+      <div class="look-shots" id="look-shots">
+        <img src="../media/look-1.webp" id="look-1" width="1800" height="1125" alt="Cortex in black and white, with glass cards over the vector field and the dock at the bottom" loading="lazy">
+        <img src="../media/look-2.webp" id="look-2" width="1800" height="1125" alt="Cortex with the amber theme" loading="lazy" hidden>
+        <img src="../media/look-3.webp" id="look-3" width="1800" height="1125" alt="The week with lectures as coloured blocks, frosted glass and round corners" loading="lazy" hidden>
+        <img src="../media/look-4.webp" id="look-4" width="1800" height="1125" alt="Cortex without the background, with solid cards and square corners" loading="lazy" hidden>
+      </div>
+    </div>
+  </section>
+
+  <section class="w inside">
+    <h2>What is inside</h2>
+    <ul>
+      <li><b>Day and week</b>Lectures, events, gym and meals on the same timeline. Behind them, if you like, the opening hours of the library and the trains. It reads and writes Apple Calendar.</li>
+      <li><b>Study</b>Exams, credits, exam dates and the hours you put into each subject. Say where and when you study: sessions and breaks line up by themselves.</li>
+      <li><b>Timer</b>Instead of a countdown, something that moves slowly. A tap shows how long is left.</li>
+      <li><b>Notes</b>Markdown, folders, links from one note to another and the graph they make.</li>
+      <li><b>Money</b>Spending, income, subscriptions and piggy banks. It tells you how much you can spend, not only how much you have.</li>
+      <li><b>Gym and diet</b>The workout of the day with the weights of last time, meals with their calories, and how steady you are, month by month.</li>
+    </ul>
+  </section>
+
+  <section class="w install" id="install">
+    <div class="lead"><h2>Install it where you study</h2><p>It works offline too. Your data stays on the device; the account is only there to find it on your other ones.</p></div>
+    <dl>
+      <div><dt>Windows</dt><dd>
+        <p>A real program, with a small window that stays on top of the others and the desktop showing through. It updates itself along with the site.</p>
+        <p class="go"><a class="btn is-first" href="https://github.com/donatomartinelli/HabitTracker/releases/latest/download/cortex-setup.exe">Download for Windows</a></p>
+        <p class="note">The first time, Windows may show “Windows protected your PC”, because the program has no paid signature. To go on: <b>More info</b>, then <b>Run anyway</b>.</p></dd></div>
+      <div><dt>iPhone, iPad</dt><dd><p><a href="https://donatomartinelli.github.io/HabitTracker/">Open Cortex</a> in Safari, press <b>Share</b>, then <b>Add to Home Screen</b>.</p></dd></div>
+      <div><dt>Android</dt><dd><p><a href="https://donatomartinelli.github.io/HabitTracker/">Open Cortex</a> in Chrome, then choose <b>Install app</b> from the menu.</p></dd></div>
+      <div><dt>Mac, Linux</dt><dd><p><a href="https://donatomartinelli.github.io/HabitTracker/">Open Cortex</a> in Chrome or Edge and press <b>install</b> in the address bar.</p></dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer><div class="w">
+  <span>Cortex, <a href="/">Donato Martinelli</a></span>
+  <span><a href="https://github.com/donatomartinelli/HabitTracker">Code</a><a href="../privacy/">Privacy</a></span>
+</div></footer>
+
+<script src="../nl-parser.js?v=a8a1f857"></script>
+<script src="../site.js?v=a8a1f857"></script>
+</body>
+</html>
